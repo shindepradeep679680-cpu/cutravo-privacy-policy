@@ -1,0 +1,35 @@
+PRIVACY POLICY (OFFLINE DESKTOP APPLICATION) — Cutravo APS
+Last Updated: 2026
+(Starter Privacy Policy template — review with a qualified lawyer before commercial distribution.)
+================================================================================
+
+1. 100% OFFLINE ARCHITECTURE — NO DATA COLLECTION OR TELEMETRY
+   Cutravo APS runs entirely offline on your local computer. The application
+   does NOT collect, transmit, sell, or upload personal data, usage analytics,
+   crash reports, media files, or recordings to any remote server or third party.
+
+2. CAMERA, MICROPHONE & SCREEN RECORDING PERMISSIONS
+   - Camera, microphone, and screen capture are accessed ONLY when you
+     explicitly start a recording inside the Record or Voice & Mic panel.
+   - Cutravo APS never accesses your camera, microphone, or screen in the
+     background, on startup, or when recording is stopped.
+   - All captured video and audio files are written strictly to your chosen
+     local folder on your own computer.
+
+3. LOCAL DATA STORED ON YOUR COMPUTER
+   To provide editing, fast preview, and crash recovery, Cutravo APS stores
+   only local files on your PC:
+   - Project files, recordings, proxies, thumbnails, freeze frames, and close
+     previews inside your local Projects/ folder (or your chosen output folder).
+   - App preferences (UI language, output folder, FFmpeg folder path, EULA
+     acceptance flag) in standard OS local settings (Qt QSettings).
+   - Local diagnostic error logs (startup_error.log, startup_crash_native.log)
+     in the application directory when an unexpected error occurs.
+
+4. YOUR CONTROL & DATA DELETION
+   Because all data stays locally on your device, you have complete control:
+   - Delete any project inside Cutravo APS (Projects -> Delete Project) to
+     remove its project file, cached proxies, thumbnails, and FX previews.
+   - Delete recordings, exported media, or log files directly from your disk
+     at any time, and revoke OS Camera/Microphone permissions via Windows
+     Privacy Settings whenever you wish.
