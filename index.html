@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,129 +5,74 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Privacy Policy - Cutravo Studio Pro</title>
 <style>
-body {
-    font-family: Arial, sans-serif;
-    max-width: 900px;
-    margin: 40px auto;
-    padding: 25px;
-    line-height: 1.8;
-    color: #333;
-    background: #fff;
-}
+body { font-family: Arial, sans-serif; max-width: 900px; margin: 40px auto; padding: 25px; line-height: 1.8; color: #333; background: #fff; overflow-wrap: break-word; }
 h1 { color: #172554; }
 h2 { color: #1d4ed8; margin-top: 30px; }
 p, li { font-size: 16px; }
 header { border-bottom: 2px solid #ddd; margin-bottom: 25px; }
-footer {
-    margin-top: 40px;
-    padding-top: 20px;
-    border-top: 1px solid #ddd;
-    color: #666;
-}
+footer { margin-top: 40px; padding-top: 20px; border-top: 1px solid #ddd; color: #666; }
 </style>
 </head>
 <body>
 
 <header>
 <h1>Privacy Policy – Cutravo Studio Pro</h1>
-<p><strong>Last Updated:</strong> 2026</p>
+<p><strong>Developer:</strong> Pradip Tukaram Shinde<br>
+<strong>Last Updated:</strong> December 16, 2026</p>
 </header>
 
-<h2>1. OFFLINE-FIRST ARCHITECTURE — NO AUTOMATIC DATA COLLECTION OR TELEMETRY</h2>
-
+<h2>1. Offline-First: No Automatic Data Collection or Telemetry</h2>
 <p>Cutravo Studio Pro runs locally on your computer. The application does NOT automatically collect, transmit, sell, or upload personal data, usage analytics, crash reports, media files, or recordings to any remote server or third party.</p>
+<p>If a release version feed is configured for update notifications, the app may perform a single anonymous read-only HTTPS check for the latest version number at startup (silently skipped when offline; no personal or device identifiers are added by the app).</p>
 
-<p>If a release version feed is configured for update notifications, the app may perform a single passive, anonymous read-only HTTPS check for the latest version number at startup (silently skipped when offline; no personal or device identifiers are sent).</p>
-
-<h2>2. CAMERA, MICROPHONE &amp; SCREEN RECORDING PERMISSIONS</h2>
-
+<h2>2. Camera, Microphone &amp; Screen Recording Permissions</h2>
 <ul>
 <li>Camera, microphone, and screen capture are accessed ONLY when you explicitly start a recording inside the Record or Voice &amp; Mic panel.</li>
 <li>Cutravo Studio Pro never accesses your camera, microphone, or screen in the background, on startup, or when recording is stopped.</li>
-<li>All captured video and audio files are written strictly to your chosen local folder on your own computer.</li>
+<li>All captured video and audio files are written to your chosen local folder on your own computer.</li>
 </ul>
 
-<h2>3. LOCAL DATA STORED ON YOUR COMPUTER</h2>
-
+<h2>3. Local Data Stored on Your Computer</h2>
 <p>To provide editing, fast preview, and crash recovery, Cutravo Studio Pro stores only local files on your PC:</p>
-
 <ul>
-<li>Project files, recordings, proxies, thumbnails, freeze frames, close previews, saved error reports (Reports/), and local diagnostic logs (startup_error.log, startup_crash_native.log, diagnostic_trace.log) are stored locally in %LOCALAPPDATA%\CutravoStudioPro\ on Windows (or in standard per-user app-data folders on macOS/Linux, or beside the script when run in portable mode from a writable folder).</li>
-<li>App preferences (UI language, output folder, FFmpeg folder path, EULA acceptance flag) are stored in standard OS local settings (Qt QSettings).</li>
+<li>Project files, recordings, proxies, thumbnails, freeze frames, close previews, saved error reports (Reports/), and local diagnostic logs (startup_error.log, startup_crash_native.log, diagnostic_trace.log) are stored in %LOCALAPPDATA%\CutravoStudioPro\ on Windows (or in standard per-user app-data folders on macOS/Linux, or beside the script when run in portable mode from a writable folder).</li>
+<li>App preferences (UI language, output folder, FFmpeg folder path, EULA acceptance flag) are stored in standard operating system settings (Qt QSettings).</li>
 </ul>
 
-<h2>4. YOUR CONTROL &amp; DATA DELETION</h2>
-
-<p>Because all data stays locally on your device, you have complete control:</p>
-
+<h2>4. Your Control &amp; Data Deletion</h2>
 <ul>
-<li>Delete any project inside Cutravo Studio Pro (Projects -&gt; Delete Project) to remove its project file, cached proxies, thumbnails, and FX previews.</li>
-<li>Uninstalling the Microsoft Store package removes its local app-data folder in %LOCALAPPDATA%\CutravoStudioPro\ automatically.</li>
-<li>Delete recordings, exported media, or log files directly from your disk at any time, and revoke OS Camera/Microphone permissions via Windows Privacy Settings whenever you wish.</li>
+<li>Delete any project inside Cutravo Studio Pro (Projects → Delete Project) to remove its project file, cached proxies, thumbnails, and FX previews.</li>
+<li>Uninstalling the Microsoft Store package removes its local app-data folder. Files you saved to other folders remain.</li>
+<li>Delete recordings, exported media, or log files from your disk at any time, and revoke camera or microphone permissions in Windows Privacy Settings.</li>
 </ul>
 
-<h2>5. VOLUNTARY ERROR REPORTS &amp; SUPPORT CONTACT</h2>
-
+<h2>5. Voluntary Error Reports &amp; Support Contact</h2>
 <ul>
-<li>Cutravo Studio Pro NEVER uploads error logs automatically.</li>
-<li>If you choose to click "Report Issue / Send Log...", the app prepares a previewable text summary (with your OS user-profile path redacted as &lt;USER_HOME&gt;) and gives you the choice to:
-    <ol>
-        <li>Open Gmail in your web browser (https://mail.google.com) with a pre-filled draft to cutravostudio@gmail.com.</li>
-        <li>Open your default desktop email app (mailto:cutravostudio@gmail.com).</li>
-        <li>Save the full diagnostic log locally as a .txt file.</li>
-        <li>Copy the report to your clipboard.</li>
-    </ol>
+<li>Cutravo Studio Pro never uploads error logs automatically.</li>
+<li>If you click "Report Issue / Send Log...", the app prepares a previewable text summary (with your user-profile path redacted as &lt;USER_HOME&gt;) and lets you choose to:
+  <ol>
+    <li>Open Gmail in your web browser with a pre-filled draft to cutravostudio@gmail.com.</li>
+    <li>Open your default desktop email app.</li>
+    <li>Save the full diagnostic log locally as a .txt file.</li>
+    <li>Copy the report to your clipboard.</li>
+  </ol>
 </li>
 <li>You review and decide whether to send any report yourself.</li>
 </ul>
 
+<h2 id="ffmpeg">6. Open-Source Licensing &amp; Source Code</h2>
+<p>Cutravo Studio Pro includes FFmpeg n9.1-7-gb19b76de55, licensed under the GNU Lesser General Public License (LGPL) version 3. It also uses Qt and PySide6 6.12.1 under LGPL version 3.</p>
+<ul>
+<li><a href="https://ffmpeg.org/">FFmpeg website</a> and <a href="https://ffmpeg.org/legal.html">license information</a></li>
+<li><a href="https://github.com/FFmpeg/FFmpeg/tree/b19b76de55">FFmpeg source, commit b19b76de55</a></li>
+<li>Source archives and build scripts: <a href="https://github.com/shindepradeep679680-cpu/cutravo-privacy-policy/releases">GitHub Releases</a></li>
+</ul>
+<p>FFmpeg and Qt are independent projects. Cutravo Studio Pro is not affiliated with or endorsed by them.</p>
+
 <footer>
-<p><strong>Support &amp; Privacy Contact:</strong>
-<a href="mailto:cutravostudio@gmail.com">cutravostudio@gmail.com</a></p>
-<p>© 2026 Cutravo Studio Pro. All ri
-<section id="ffmpeg" class="card">
-  <h2>FFmpeg Licensing &amp; Source Code Information</h2>
-
-  <p>
-    Cutravo Studio Pro uses FFmpeg for audio and video processing.
-    FFmpeg is licensed under the GNU Lesser General Public License
-    (LGPL) version 2.1 or later, subject to the actual bundled build.
-  </p>
-
-  <ul>
-    <li>
-      Official FFmpeg website:
-      <a href="https://ffmpeg.org/">FFmpeg.org</a>
-    </li>
-    <li>
-      FFmpeg source code:
-      <a href="https://github.com/FFmpeg/FFmpeg/tree/0cad0744d7">
-        FFmpeg source commit 0cad0744d7
-      </a>
-    </li>
-    <li>
-      FFmpeg licensing:
-      <a href="https://ffmpeg.org/legal.html">
-        License and legal information
-      </a>
-    </li>
-    <li>
-      Corresponding source archive and build configuration:
-      Available through the project's GitHub Releases once uploaded.
-      <a href="https://github.com/shindepradeep679680-cpu/cutravo-studio-pro/releases">
-        GitHub Releases
-      </a>
-    </li>
-  </ul>
-
-  <p>
-    FFmpeg is an independent open-source project.
-    Cutravo Studio Pro is not affiliated with the FFmpeg project.
-  </p>
-</section>
-ghts reserved.</p>
+<p><strong>Support &amp; Privacy Contact:</strong> <a href="mailto:cutravostudio@gmail.com">cutravostudio@gmail.com</a></p>
+<p>© 2026 Pradip Tukaram Shinde. All rights reserved.</p>
 </footer>
 
 </body>
-    
 </html>
