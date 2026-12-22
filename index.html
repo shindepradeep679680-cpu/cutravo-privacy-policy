@@ -18,11 +18,12 @@ footer { margin-top: 40px; padding-top: 20px; border-top: 1px solid #ddd; color:
 <header>
 <h1>Privacy Policy – Cutravo Studio Pro</h1>
 <p><strong>Developer:</strong> Pradip Tukaram Shinde<br>
-<strong>Last Updated:</strong> December 16, 2026</p>
+<strong>Last Updated:</strong> December 21, 2026</p>
 </header>
 
-<h2>1. Offline-First: No Automatic Data Collection or Telemetry</h2>
-<p>Cutravo Studio Pro runs locally on your computer. The application does NOT automatically collect, transmit, sell, or upload personal data, usage analytics, crash reports, media files, or recordings to any remote server or third party.</p>
+<h2>1. Offline-First: No Telemetry, Analytics, or Media Uploads</h2>
+<p>Cutravo Studio Pro processes and exports all videos, audio, and projects locally on your computer. The developer does NOT collect, transmit, sell, or upload your personal data, usage analytics, crash reports, media files, or recordings to any developer server or third party.</p>
+<p><strong>Microsoft Store Subscription Checks:</strong> When installed from the Microsoft Store, Cutravo Studio Pro checks your active Pro subscription status through the official Windows Store licensing API (<code>Windows.Services.Store</code>) at startup, before exporting, and after a purchase. All subscription billing, payments, renewals, and cancellations are handled directly by Microsoft; Cutravo Studio Pro never receives or stores your payment details.</p>
 <p>If a release version feed is configured for update notifications, the app may perform a single anonymous read-only HTTPS check for the latest version number at startup (silently skipped when offline; no personal or device identifiers are added by the app).</p>
 
 <h2>2. Camera, Microphone &amp; Screen Recording Permissions</h2>
@@ -37,6 +38,7 @@ footer { margin-top: 40px; padding-top: 20px; border-top: 1px solid #ddd; color:
 <ul>
 <li>Project files, recordings, proxies, thumbnails, freeze frames, close previews, saved error reports (Reports/), and local diagnostic logs (startup_error.log, startup_crash_native.log, diagnostic_trace.log) are stored in %LOCALAPPDATA%\CutravoStudioPro\ on Windows (or in standard per-user app-data folders on macOS/Linux, or beside the script when run in portable mode from a writable folder).</li>
 <li>App preferences (UI language, output folder, FFmpeg folder path, EULA acceptance flag) are stored in standard operating system settings (Qt QSettings).</li>
+<li><strong>7-Day Trial &amp; License Cache:</strong> To count the 7-day free trial without requiring a payment card up front and to allow brief offline use after a verified subscription, the app stores your first-launch date and last verified license status locally on your PC. This data never leaves your device.</li>
 </ul>
 
 <h2>4. Your Control &amp; Data Deletion</h2>
@@ -61,7 +63,7 @@ footer { margin-top: 40px; padding-top: 20px; border-top: 1px solid #ddd; color:
 </ul>
 
 <h2 id="ffmpeg">6. Open-Source Licensing &amp; Source Code</h2>
-<p>Cutravo Studio Pro includes FFmpeg n9.1-7-gb19b76de55, licensed under the GNU Lesser General Public License (LGPL) version 3. It also uses Qt and PySide6 6.12.1 under LGPL version 3.</p>
+<p>Cutravo Studio Pro includes FFmpeg n9.1-7-gb19b76de55, licensed under the GNU Lesser General Public License (LGPL) version 3. It also uses Qt and PySide6 6.12.1 under LGPL version 3, and PyWinRT (MIT License) for Microsoft Store licensing.</p>
 <ul>
 <li><a href="https://ffmpeg.org/">FFmpeg website</a> and <a href="https://ffmpeg.org/legal.html">license information</a></li>
 <li><a href="https://github.com/FFmpeg/FFmpeg/tree/b19b76de55">FFmpeg source, commit b19b76de55</a></li>
